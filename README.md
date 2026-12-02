@@ -15,11 +15,11 @@ A simple book tracker, where the user will be able to track books they want to r
 - [x] Module 6
 - [x] Module 7
 - [x] Module 8
-- [ ] Module 9
+- [x] Module 9
 - [ ] Module 10
-- [ ] Module 11
-- [ ] Module 12
-- [ ] Module 13
+- [x] Module 11
+- [x] Module 12
+- [x] Module 13
 - [ ] Module 14
 - [ ] Module 15
 

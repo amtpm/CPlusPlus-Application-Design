@@ -1,0 +1,2 @@
+# Module 8 - Input Validation & Protecting Data
+A smaller part of my Midterm program, showing the validation feature in an isolated manner since my program already included this feature. Invalid input shows an error and asks again.
